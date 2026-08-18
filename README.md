@@ -2,8 +2,6 @@
 
 Python toolkit for analyzing application, automation, API, CI/CD, and microservice logs.
 
-It is designed as an **SDET / Quality Engineering portfolio project** rather than a one-off parsing script.
-
 ## What it demonstrates
 
 - Python package design
