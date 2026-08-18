@@ -1,0 +1,7 @@
+Running 1 test using 1 worker
+[chromium] › checkout.spec.ts:42 › checkout
+Error: locator.click: Timeout 30000ms exceeded.
+Call log:
+- waiting for locator('[data-testid="place-order"]')
+- locator resolved to hidden element
+TimeoutException: checkout action timed out

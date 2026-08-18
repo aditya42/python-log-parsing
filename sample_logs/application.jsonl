@@ -1,0 +1,3 @@
+{"timestamp":"2026-08-13T10:01:00Z","level":"INFO","service":"gateway","traceId":"abc123","message":"Incoming checkout request"}
+{"timestamp":"2026-08-13T10:01:01Z","level":"INFO","service":"auth","traceId":"abc123","message":"Authentication completed"}
+{"timestamp":"2026-08-13T10:01:03Z","level":"ERROR","service":"payment","traceId":"abc123","status":500,"method":"POST","endpoint":"/api/payment","message":"Payment authorization failed"}

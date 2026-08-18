@@ -1,0 +1,8 @@
+2026-08-13 10:01:00 INFO [gateway] traceId=abc123 Incoming checkout request
+2026-08-13 10:01:01 INFO [auth] traceId=abc123 Authentication completed
+2026-08-13 10:01:02 INFO [checkout] traceId=abc123 Checkout initiated
+2026-08-13 10:01:03 ERROR [payment] traceId=abc123 Payment authorization failed status=500
+2026-08-13 10:01:04 ERROR [checkout] traceId=abc123 Internal Server Error while creating order
+2026-08-13 10:02:00 WARN [auth] traceId=def456 expired token received
+2026-08-13 10:02:01 ERROR [auth] traceId=def456 Unauthorized request status=401
+2026-08-13 10:03:00 INFO [catalog] traceId=ghi789 Product search completed

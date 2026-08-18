@@ -1,0 +1,5 @@
+2026-08-13 11:00:00 INFO user=qa.user@example.com login attempt
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.super-secret-token-value.signature
+password=MySecretPassword123
+api_key=abcdef1234567890
+Cookie: sessionid=abc123; auth=xyz456

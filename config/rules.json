@@ -1,0 +1,58 @@
+{
+  "classifications": {
+    "TIMEOUT": [
+      "TimeoutException",
+      "timed out",
+      "timeout exceeded",
+      "waiting for locator"
+    ],
+    "AUTOMATION_DEFECT": [
+      "NoSuchElementException",
+      "StaleElementReferenceException",
+      "strict mode violation",
+      "locator resolved to",
+      "ElementClickInterceptedException"
+    ],
+    "AUTHENTICATION": [
+      "401",
+      "Unauthorized",
+      "invalid token",
+      "expired token",
+      "authentication failed"
+    ],
+    "TEST_DATA": [
+      "test data",
+      "user not found",
+      "duplicate test user",
+      "invalid fixture"
+    ],
+    "NETWORK": [
+      "ECONNRESET",
+      "ENOTFOUND",
+      "connection refused",
+      "socket hang up",
+      "DNS"
+    ],
+    "DEPENDENCY_FAILURE": [
+      "502",
+      "503",
+      "504",
+      "upstream",
+      "dependency unavailable"
+    ],
+    "APPLICATION_DEFECT": [
+      "NullPointerException",
+      "Internal Server Error",
+      "500",
+      "application error",
+      "Payment authorization failed"
+    ],
+    "ENVIRONMENT": [
+      "browser failed to launch",
+      "disk full",
+      "out of memory",
+      "environment unavailable",
+      "service unavailable"
+    ]
+  }
+}
