@@ -1,6 +1,6 @@
 # SDET Log Analyzer
 
-A GitHub-ready Python toolkit for analyzing application, automation, API, CI/CD, and microservice logs.
+Python toolkit for analyzing application, automation, API, CI/CD, and microservice logs.
 
 It is designed as an **SDET / Quality Engineering portfolio project** rather than a one-off parsing script.
 
